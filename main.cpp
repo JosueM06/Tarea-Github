@@ -4,9 +4,10 @@ using namespace std;
 int a;
 int b;
 int suma;
+int resta;
 
 int main() {
-    cout << "Hola, en este progrma podras sumar numeros" << endl;
+    cout << "Suma de numeros" << endl;
     cout << "Ingrese el primer nuemro a sumar: " << endl;
     cin >> a;
 
@@ -15,7 +16,7 @@ int main() {
     suma = a + b;
 
     cout << "La suma de los numeros es: " << suma << endl;
-    cout << "Gracias por utilizar este programa." << endl;
+    cout << "Fin del programa." << endl;
 
     return 0;
 }
