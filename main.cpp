@@ -6,7 +6,7 @@ int b;
 int suma;
 
 int main() {
-    cout << "Suma de numeros" << endl;
+    cout << "Hola, en este progrma podras sumar numeros" << endl;
     cout << "Ingrese el primer nuemro a sumar: " << endl;
     cin >> a;
 
@@ -15,6 +15,7 @@ int main() {
     suma = a + b;
 
     cout << "La suma de los numeros es: " << suma << endl;
+    cout << "Gracias por utilizar este programa." << endl;
 
     return 0;
 }
